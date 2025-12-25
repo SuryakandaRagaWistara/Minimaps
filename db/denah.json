@@ -1,0 +1,56 @@
+{"maps": [
+{
+  "id": "1",
+  "name": "Lantai 1",
+  "imageUrl": "../Denah/Lt1.png",
+  "originalWidth": 1,
+  "originalHeight": 1,
+  "displayWidth": 250,
+  "displayHeight": 250,
+  "svgNodes": [
+    { "id": 101, "cx": 174, "cy": 94, "name": "Kelas A" },
+    { "id": 102, "cx": 174, "cy": 129, "name": "Kelas B" },
+    { "id": 103, "cx": 174, "cy": 160, "name": "Kelas C" },
+    { "id": 104, "cx": 174, "cy": 215, "name": "Kelas D" },
+    { "id": 105, "cx": 174, "cy": 244, "name": "Kelas E" },
+    { "id": 106, "cx": 109, "cy": 102, "name": "Kelas F" },
+    { "id": 107, "cx": 115, "cy": 155, "name": "Kelas G" },
+    { "id": 108, "cx": 109, "cy": 213, "name": "Kelas H" },
+    { "id": 109, "cx": 109, "cy": 245, "name": "Kelas I" },
+    { "id": 110, "cx": 162, "cy": 305, "name": "Kelas J" },
+    { "id": 111, "cx": 195, "cy": 305, "name": "Kelas K" },
+    { "id": 112, "cx": 162, "cy": 360, "name": "Kelas L" },
+    { "id": 113, "cx": 195, "cy": 360, "name": "Kelas M" },
+    { "id": 114, "cx": 254, "cy": 335, "name": "Kelas N" },
+    { "id": 115, "cx": 283, "cy": 335, "name": "Kelas o" }
+  ]
+},
+
+        {
+  "id": 2,
+  "name": "Lantai 2",
+  "imageUrl": "../Denah/Lt2.png",
+  "originalWidth": 1,
+  "originalHeight": 1,
+  "displayWidth": 250,
+  "displayHeight": 250,
+  "scaleX": 1,
+  "scaleY": 1,
+  "nodes": [],
+  "svgNodes": [
+    { "cx": 174, "cy": 40, "name": "Kelas A" },
+    { "cx": 174, "cy": 75, "name": "Kelas B" },
+    { "cx": 174, "cy": 108, "name": "Kelas C" },
+    { "cx": 174, "cy": 162, "name": "Kelas D" },
+    { "cx": 174, "cy": 190, "name": "Kelas E" },
+    { "cx": 111, "cy": 192, "name": "Kelas F" },
+    { "cx": 111, "cy": 155, "name": "Kelas G" },
+    { "cx": 162, "cy": 252, "name": "Kelas H" },
+    { "cx": 195, "cy": 252, "name": "Kelas I" },
+    { "cx": 162, "cy": 309, "name": "Kelas J" },
+    { "cx": 195, "cy": 309, "name": "Kelas K" },
+    { "cx": 254, "cy": 279, "name": "Kelas L" },
+    { "cx": 283, "cy": 279, "name": "Kelas M" }
+  ]
+}]
+}

@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "raga",
+      "password": "ragaganteng",
+      "role": "user"
+    },
+    {
+      "id": "59d5",
+      "username": "raga24",
+      "password": "kontol",
+      "role": "user"
+    },
+    {
+      "id": "18b7",
+      "username": "kontol",
+      "password": "kontol21",
+      "role": "user"
+    }
+  ]
+}
